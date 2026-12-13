@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "annotation.schema.json",
+  "title": "One reviewer label",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["item_id", "reviewer_id", "ambiguous", "not_assessable"],
+  "properties": {
+    "item_id": { "type": "string" },
+    "reviewer_id": { "type": "string", "description": "Pseudonym. Not a real name." },
+    "label": {
+      "type": ["string", "null"],
+      "enum": [
+        "supported",
+        "partially_supported",
+        "contradicted",
+        "insufficient_evidence",
+        null
+      ]
+    },
+    "rationale": { "type": "string" },
+    "evidence_span": { "type": "string" },
+    "ambiguous": { "type": "boolean" },
+    "not_assessable": { "type": "boolean" }
+  }
+}

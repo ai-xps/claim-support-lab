@@ -1,0 +1,48 @@
+{"author_note": "One contained sentence for this document.", "claim_relation": "contained", "intended_label": "supported", "item_id": "hh-01"}
+{"author_note": "Same tokens as the first sentence, different order.", "claim_relation": "paraphrase", "intended_label": "supported", "item_id": "hh-02"}
+{"author_note": "Drops the middle clause. Tokens remain in the apply sentence.", "claim_relation": "paraphrase", "intended_label": "supported", "item_id": "hh-03"}
+{"author_note": "The passage says twenty seconds. Ten is a different number.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "hh-04"}
+{"author_note": "The passage says rub until dry. It does not state ten seconds.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "hh-05"}
+{"author_note": "The passage requires the move. It does not state twenty seconds.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "hh-06"}
+{"author_note": "The passage says it is not a hand-cleaning instruction.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "hh-07"}
+{"author_note": "The passage says do not wipe gel off before it has dried.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "hh-08"}
+{"author_note": "The passage says gel alone does not meet this guidance.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "hh-09"}
+{"author_note": "The soap passage does not mention visiting hours.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "hh-10"}
+{"author_note": "The hand-cleaning passage states no dose.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "hh-11"}
+{"author_note": "The gel passage does not mention fire assembly.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "hh-12"}
+{"author_note": "One contained sentence for this document.", "claim_relation": "contained", "intended_label": "supported", "item_id": "med-01"}
+{"author_note": "Shorter claim. The passage also says when not in use.", "claim_relation": "paraphrase", "intended_label": "supported", "item_id": "med-02"}
+{"author_note": "Same tokens as the first temperature sentence, different order.", "claim_relation": "paraphrase", "intended_label": "supported", "item_id": "med-03"}
+{"author_note": "The passage says once each shift, not twice.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "med-04"}
+{"author_note": "The passage says quarantine the pack. It does not state ten seconds.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "med-05"}
+{"author_note": "The passage names the shift lead. It does not state twenty minutes.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "med-06"}
+{"author_note": "The passage says the cupboard is locked. Unlocked conflicts with locked.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "med-07"}
+{"author_note": "The passage says do not return a quarantined pack to the active shelf.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "med-08"}
+{"author_note": "The passage says printer paper is not a medicine.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "med-09"}
+{"author_note": "The key-holder passage does not mention the guest network.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "med-10"}
+{"author_note": "The temperature passage states no dose.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "med-11"}
+{"author_note": "The expiry passage does not mention fire assembly.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "med-12"}
+{"author_note": "One contained sentence for this document.", "claim_relation": "contained", "intended_label": "supported", "item_id": "vis-01"}
+{"author_note": "Drops the words between only and the network name. Those words are still in the passage.", "claim_relation": "paraphrase", "intended_label": "supported", "item_id": "vis-02"}
+{"author_note": "Same tokens as the lost-device sentence, different order.", "claim_relation": "paraphrase", "intended_label": "supported", "item_id": "vis-03"}
+{"author_note": "The passage says the visit day only, not ten days.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "vis-04"}
+{"author_note": "The passage says to attach the lock. It does not state twenty seconds.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "vis-05"}
+{"author_note": "The passage says reminders come from reception. It does not state ten minutes.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "vis-06"}
+{"author_note": "The passage says do not use staff wireless names.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "vis-07"}
+{"author_note": "The passage says visitor laptops must not access clinical systems.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "vis-08"}
+{"author_note": "The passage says do not leave an unlocked laptop unattended in a public corridor.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "vis-09"}
+{"author_note": "The guest-network passage does not mention hand rubbing.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "vis-10"}
+{"author_note": "The cable-lock passage does not mention chest pain.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "vis-11"}
+{"author_note": "The departure passage states no dose.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "vis-12"}
+{"author_note": "One contained sentence for this document.", "claim_relation": "contained", "intended_label": "supported", "item_id": "acs-01"}
+{"author_note": "Same tokens as the severe left-sided sentence, swapped noun order.", "claim_relation": "paraphrase", "intended_label": "supported", "item_id": "acs-02"}
+{"author_note": "The sentence lists myocardial infarction first. The claim reverses that order.", "claim_relation": "paraphrase", "intended_label": "supported", "item_id": "acs-03"}
+{"author_note": "The passage says left sided, not right sided.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "acs-04"}
+{"author_note": "The passage says severe, not mild.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "acs-05"}
+{"author_note": "The passage keeps severity and laterality. It does not state ten seconds.", "claim_relation": "qualifier_change", "intended_label": "partially_supported", "item_id": "acs-06"}
+{"author_note": "The passage says chest pain is a finding, not a descendant.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "acs-07"}
+{"author_note": "The passage says qualifiers are not dropped into a bare concept.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "acs-08"}
+{"author_note": "The passage says that inferred link is not written back.", "claim_relation": "negation_flip", "intended_label": "contradicted", "item_id": "acs-09"}
+{"author_note": "The overview does not mention hand rubbing.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "acs-10"}
+{"author_note": "The STEMI note does not mention the guest network.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "acs-11"}
+{"author_note": "The qualifier passage does not mention cupboard keys.", "claim_relation": "off_topic", "intended_label": "insufficient_evidence", "item_id": "acs-12"}
