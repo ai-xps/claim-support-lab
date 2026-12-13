@@ -1,0 +1,16 @@
+{
+  "seed": 7,
+  "dataset_version": "v1",
+  "rule": "Split by document_id. A document is entirely development or entirely held-out.",
+  "development_documents": [
+    "northmere-hand-hygiene",
+    "northmere-medicines-cupboard"
+  ],
+  "heldout_documents": [
+    "northmere-visitor-laptop",
+    "northmere-acs-chest-pain"
+  ],
+  "exclusion_reasons": [
+    "The sentence containing HIP-HIDDEN-TOKEN is never used as a passage quote. That sentence belongs to the platform injection check."
+  ]
+}

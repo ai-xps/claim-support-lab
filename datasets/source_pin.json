@@ -1,0 +1,10 @@
+{
+  "sibling": "healthcare_intel_platform/data/synthetic",
+  "note": "SHA-256 of the four fictional Northmere markdown files. The lab does not import the platform package.",
+  "files": {
+    "northmere-acs-chest-pain.md": "a1167990c1cee128251bd172096282cc16215cebbabaa29390775bdfd4b35753",
+    "northmere-hand-hygiene.md": "75d0e37c7b7e68f88525d0e84977699d77d3c01335d7793d99bcc6ee7d2a683e",
+    "northmere-medicines-cupboard.md": "42e08a43c86286e1f7a05d2469a6faa1fbe462eceff2c8440b71047dbe71ddb5",
+    "northmere-visitor-laptop.md": "32ac9cdbec7cad9880c4fc005120d5a42e892199df20687218dadec849b85522"
+  }
+}
