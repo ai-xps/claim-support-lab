@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "item.schema.json",
+  "title": "Unlabelled claim-passage item",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "item_id",
+    "question",
+    "claim",
+    "passage_quote",
+    "document_id",
+    "version",
+    "corpus",
+    "licence",
+    "section",
+    "source_path",
+    "source_sha256"
+  ],
+  "properties": {
+    "item_id": { "type": "string" },
+    "question": { "type": "string" },
+    "claim": { "type": "string", "minLength": 1 },
+    "passage_quote": { "type": "string", "minLength": 1 },
+    "document_id": { "type": "string" },
+    "version": { "type": "string" },
+    "corpus": { "type": "string" },
+    "licence": { "type": "string" },
+    "section": { "type": "string" },
+    "source_path": { "type": "string" },
+    "source_sha256": { "type": "string" }
+  }
+}
