@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+.env
+var/
+annotation/reviewers/
+annotation/adjudicated.jsonl
+annotation/disagreements.jsonl
+annotation/identity_key.json
