@@ -1,5 +1,8 @@
 # Claim-support evaluation lab
 
+
+Portfolio context: see the [AI-XPS Portfolio Capability Map](https://github.com/ai-xps/ai-engineering-bridge/blob/main/PORTFOLIO_CAPABILITY_MAP.md) for this repository's role, related engineering capabilities, reviewer evidence and current claim boundaries.
+
 This lab asks one question: **does the cited passage support the claim?**
 
 A claim is one sentence. A passage is the quoted text offered as the reason. A judge, human or automated, assigns one label from a fixed set. The lab measures whether the automated label matches an independent human label.
