@@ -11,6 +11,8 @@ The passages are fictional Northmere teaching documents from the [Healthcare Int
 
 The current report is a **pipeline check**. Human review has not been collected. Author-draft labels let the code run. They are not agreement with a person.
 
+**Reviewing this project?** Start with the [10-minute portfolio review](docs/PORTFOLIO_REVIEW.md).
+
 ## Read this first
 
 1. [SAFETY.md](SAFETY.md) — what this repository must not be used for.
